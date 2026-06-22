@@ -1,0 +1,55 @@
+
+> weatherguard-admin@0.1.0 dev
+> npm-run-all --parallel dev:api dev:admin
+
+
+> weatherguard-admin@0.1.0 dev:admin
+> npm --workspace admin run dev
+
+
+> weatherguard-admin@0.1.0 dev:api
+> npm --workspace api run start:dev
+
+
+> @weatherguard/api@0.1.0 start:dev
+> nest start --watch
+
+
+> @weatherguard/admin@0.1.0 dev
+> vite --host 0.0.0.0
+
+
+  [32m[1mVITE[22m v7.3.5[39m  [2mready in [0m[1m883[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.31:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2J[3J[H[[90m4:10:58 PM[0m] Starting compilation in watch mode...
+
+[[90m4:11:04 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +40ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +54ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +3ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWeatherModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/auth}:[39m[38;5;3m +43ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/login, POST} route[39m[38;5;3m +7ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/invites/request, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id/status, PATCH} route[39m[38;5;3m +3ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mWeatherController {/weather}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/weather/trigger, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/weather/alerts, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15576  - [39m06/22/2026, 4:11:06 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +43ms[39m
